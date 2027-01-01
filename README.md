@@ -102,7 +102,7 @@ python tests/test_toy.py
 ```
 
 ## Reference
-Saadatpour, A., Nematian, J., Shahbaz, S. *Bi-Objective Optimization of a Multi-Period Closed-Loop Glass Supply Chain Network: An Exact AUGMECON2 Approach* (conference paper). An extended journal version is currently under review..
+Saadatpour, A., et al. *Bi-Objective Optimization of a Multi-Period Closed-Loop Glass Supply Chain Network: An Exact AUGMECON2 Approach* (conference paper). An extended journal version is currently under review..
 Mavrotas, G. and Florios, K. (2013). An improved version of the augmented ε-constraint method (AUGMECON2) for finding the exact Pareto set in multi-objective integer programming problems. *Applied Mathematics and Computation*, 219(18), 9652-9669.
 
 © the authors. The material is shared for viewing; please contact me before reusing it.
